@@ -2,3 +2,5 @@
   - npm
     - eslint
       - babel
+        - mocha
+          - karma
