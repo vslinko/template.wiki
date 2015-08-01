@@ -1,0 +1,4 @@
+- license, readme, gitignore, editorconfig
+  - npm
+    - eslint
+      - babel
